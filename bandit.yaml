@@ -1,0 +1,11 @@
+# Bandit configuration
+# https://bandit.readthedocs.io/en/latest/config.html
+
+exclude_dirs:
+  - tests
+
+# Add rule IDs to skip as needed, e.g. ['B101']
+skips: []
+
+# Restrict which tests run by listing them here; empty means default
+# tests: ['B301', 'B403']
